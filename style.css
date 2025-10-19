@@ -1,0 +1,378 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.lavishly-yours-regular {
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.announcment{
+    display: flex;
+    padding: 10px 100px;
+    justify-content: space-between;
+    border: 1px solid gray;
+}
+
+.announcment a{
+    text-decoration: none;
+    color: black;
+}
+
+.list_link li{
+    list-style: none;
+}
+
+.list_link{
+    display: flex;
+    gap: 20px;
+}
+
+.icons{
+    display: flex;
+    gap: 20px;
+}
+
+.list_icons{
+    display: flex;
+    gap: 20px;
+}
+
+.navbar{
+    padding: 25px 100px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 10000;
+}
+
+.navbar ul{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar li{
+    list-style: none;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: black;
+}
+
+.navbar i{
+    font-size: 20px;
+}
+
+.announcment2{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px 0px;
+} 
+
+.announcment2 a{
+    color: brown;
+    text-decoration: none;
+}
+
+.hero1{
+    background: url(./images/hero_slider_1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.hero_text_center{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero_text{
+    padding: 150px;
+    text-align: center;
+}
+
+.hero_text a{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 15px 30px;
+    border-radius: 10px;
+}
+
+.style_text{
+    font-family: "Lavishly Yours", cursive;
+}
+
+.Trending-This-Week{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+
+.collection_links{
+    display: flex;
+    align-items: center;
+}
+
+.collection_links ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.collection_links a{
+    text-decoration: none;
+    color: black;
+}
+
+.cards1{
+    display: flex;
+    padding: 20px 0px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.card1{
+    background: url(./images/card1_image.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 350px;
+    width: 350px;
+    display: flex;
+    align-items: flex-end;
+    opacity: 0.5;
+}
+
+.card2{
+    background: url(./images/card3_image.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 350px;
+    width: 350px;
+    display: flex;
+    align-items: flex-end;
+    opacity: 0.5;
+}
+
+.card3{
+    background: url(./images/card2_image.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 350px;
+    width: 350px;
+    display: flex;
+    align-items: flex-end;
+    opacity: 0.5;
+}
+
+.cards-text{
+    color: white;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+}
+
+.card1:hover, .card2:hover, .card3:hover{
+    opacity: 1;
+}
+
+.cards2{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 20px 0px;
+}
+
+.cards2 img{
+    height: 250px;
+    width: 250px;
+}
+
+.card2_text{
+    padding: 20px 0px;
+}
+
+.card2_text span{
+    text-decoration: line-through;
+    color: red;
+    opacity: 0.5;
+}
+
+.testimonials{
+    text-align: center;
+    padding: 50px 0px;
+    background-color: #f3ead8;
+}
+
+.testimonials_profile{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.testimonials_profile_text{
+    text-align: left;
+}
+
+.testimonials_profile_text p{
+    padding: 3px;
+}
+
+.testimonials_profile_text h5{
+    padding: 3px;
+    opacity: 0.5;
+}
+
+.testimonials_profile img{
+    height: 50px;
+    width: 50px;
+}
+
+.cards3{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 20px 0px;
+}
+
+.cards3 img{
+    height: 250px;
+    width: 250px;
+}
+
+.YOU_MAY_LIKE{
+    text-align: center;
+    padding: 20px 0px;
+}
+
+.latest_news{
+    background-color: lightgray;
+}
+
+.latest_news_heading{
+    text-align: center;
+    padding: 20px 0px;
+}
+
+.cards4{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 20px 0px;
+}
+
+.cards4 img{
+    height: 350px;
+    width: 350px;
+}
+
+.card4_text{
+    padding: 20px 0px;
+}
+
+.card4_text p, .card4_text h2{
+    width: 100%;
+}
+
+.services{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 50px 0px;
+}
+
+.service_card1{
+    padding: 10px;
+}
+
+.footer{
+    padding: 30px 50px 20px 50px;
+    background-color: black;
+    color: white;
+}
+
+.subscribe{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+
+.subscribe_form{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.subscribe_form input{
+    height: 40px;
+    width: 300px;
+}
+
+.subscribe_form a{
+    background-color: brown;
+    text-decoration: none;
+    color: white;
+    padding: 12px;
+}
+
+.subscribe_icons{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright{
+    text-align: center;
+}
+
+hr{
+    opacity: 0.5;
+}
+
+.footer-links{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+
+.link_list ul{
+    list-style: none;
+}
+
+.link_list a{
+    text-decoration: none;
+    color: white;
+}
+
+.link_list li{
+    padding: 5px 0px;
+}
+
+@media (max-width: 768px) {
+    .announcment, .icons, .list_icons, .list_link{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .announcment2, .YOU_MAY_LIKE, .latest_news_heading{
+        font-size: 10px;
+    }
+
+    .cards1, .cards2, .cards3, .cards4, .services, .subscribe, .footer-links{
+        flex-wrap: wrap;
+    }
+
+
+}
